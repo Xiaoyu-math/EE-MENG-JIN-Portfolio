@@ -1,20 +1,61 @@
-# EE MENG JIN Portfolio
+# EE MENG JIN - Software Developer Portfolio
 
 ## About Me
-Computer Science student at APU interested in software development and problem solving.
+I am a Year 2 Computer Science student at Asia Pacific University (APU) with a strong interest in software development, system design, and problem-solving.
+
+I enjoy building real-world systems that manage data efficiently and solve practical problems.
+
+---
 
 ## Projects
 
 ### 🚍 Bus Reservation System (C)
-- Booking system
-- Cancellation system
-- File handling
-- Data management
+A console-based system for managing bus ticket bookings.
+
+**Features:**
+- Ticket booking
+- Ticket cancellation
+- Seat management
+- File handling for data storage
+
+---
+
+### ✈️ Flight Reservation System (C / Java)
+A system designed to handle airline booking operations.
+
+**Features:**
+- Flight scheduling
+- Reservation management
+- Data handling
+
+---
+
+### 🏥 Medical Center System (C / Java)
+A system for managing patient and medical records.
+
+**Features:**
+- Patient registration
+- Record management
+- Data storage and retrieval
+
+---
 
 ## Skills
+
+**Programming Languages:**
 - C, Java, Python
-- SQL
-- Problem solving
+
+**Database:**
+- SQL (basic)
+
+**Concepts:**
+- Data Structures
+- File Handling
+- System Design
+- Problem Solving
+
+---
 
 ## Contact
-Email: mengjinee2005@gmai.com
+Email: mengjinee2005@gmail.com
+Phone: +60176687882
